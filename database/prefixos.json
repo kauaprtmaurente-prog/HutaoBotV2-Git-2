@@ -1,0 +1,9 @@
+{
+  "multiprefixo": true,
+  "prefixoPrincipal": "/",
+  "lista": [
+    "/",
+    "!",
+    "$"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "120363421009607678@g.us": {
+    "inicioSemana": 1796220197529,
+    "usuarios": {
+      "145152798621752": {
+        "numero": "145152798621752",
+        "jid": "145152798621752@lid",
+        "nome": "",
+        "maiorPct": 62,
+        "ultimaPct": 62,
+        "vezesMedido": 1,
+        "atualizadoEm": 1796220205413
+      },
+      "196447710515226": {
+        "numero": "196447710515226",
+        "jid": "196447710515226@lid",
+        "nome": "",
+        "maiorPct": 61,
+        "ultimaPct": 61,
+        "vezesMedido": 1,
+        "atualizadoEm": 1796220210639
+      },
+      "241433063747794": {
+        "numero": "241433063747794",
+        "jid": "241433063747794@lid",
+        "nome": "",
+        "maiorPct": 79,
+        "ultimaPct": 79,
+        "vezesMedido": 1,
+        "atualizadoEm": 1796220217231
+      },
+      "235373351444725": {
+        "numero": "235373351444725",
+        "jid": "235373351444725@lid",
+        "nome": "",
+        "maiorPct": 35,
+        "ultimaPct": 35,
+        "vezesMedido": 1,
+        "atualizadoEm": 1796220225841
+      },
+      "203195171229818": {
+        "numero": "203195171229818",
+        "jid": "203195171229818@lid",
+        "nome": "",
+        "maiorPct": 42,
+        "ultimaPct": 42,
+        "vezesMedido": 1,
+        "atualizadoEm": 1796220232258
+      }
+    }
+  },
+  "120363433267153072@g.us": {
+    "inicioSemana": 1796223695445,
+    "usuarios": {
+      "91878661861520": {
+        "numero": "91878661861520",
+        "jid": "91878661861520@lid",
+        "nome": "",
+        "maiorPct": 81,
+        "ultimaPct": 81,
+        "vezesMedido": 2,
+        "atualizadoEm": 1796223844882
+      }
+    }
+  }
+}

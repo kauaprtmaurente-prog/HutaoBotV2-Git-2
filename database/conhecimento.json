@@ -1,0 +1,30 @@
+{
+  "perguntas": {
+
+    "qual seu nome": "🤖 Meu nome é HutaoBot.",
+
+    "como você se chama": "🤖 Meu nome é HutaoBot.",
+
+    "quem é você": "🤖 Sou o assistente virtual do HutaoBot.",
+
+    "quem te criou": "👨‍💻 Fui criado pelo Kauã.",
+
+    "quem é seu dono": "👨‍💻 Meu criador é Kauã.",
+
+    "para que serve adv": "⚠️ O comando ADV aplica advertências aos membros.",
+
+    "o que faz adv": "⚠️ O comando ADV aplica advertências aos membros.",
+
+    "para que serve mute": "🔇 O comando mute silencia um usuário temporariamente.",
+
+    "o que faz mute": "🔇 O comando mute silencia um usuário temporariamente.",
+
+    "para que serve ban": "⛔ O comando ban remove membros do grupo.",
+
+    "o que faz ban": "⛔ O comando ban remove membros do grupo.",
+
+    "para que serve menu": "📋 O menu mostra todos os comandos disponíveis.",
+
+    "o que faz menu": "📋 O menu mostra todos os comandos disponíveis."
+  }
+}
